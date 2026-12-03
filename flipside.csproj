@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+
+	<!-- References -->
+	<ItemGroup>
+	  <Folder Include="Assets\" />
+	  <Folder Include="Content\Dusts\" />
+	  <Folder Include="Content\Items\Accessories\" />
+	  <Folder Include="Content\Items\Weapons\Melee\" />
+	  <Folder Include="Content\Items\Weapons\Mage\" />
+	  <Folder Include="Content\Items\Weapons\Summoner\" />
+	  <Folder Include="Content\Items\Weapons\Ranged\" />
+	  <Folder Include="Content\NPCs\" />
+	  <Folder Include="Core\" />
+	</ItemGroup>
+
+</Project>

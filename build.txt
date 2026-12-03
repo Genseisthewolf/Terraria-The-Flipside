@@ -1,0 +1,3 @@
+displayName = Terraria: The Flipside
+author = Genesisthewolf
+version = 0.1
